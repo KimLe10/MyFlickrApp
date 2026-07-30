@@ -1,0 +1,42 @@
+{
+  "title": "Recent Uploads tagged flowers",
+  "link": "https://www.flickr.com/photos/tags/flowers/",
+  "description": "",
+  "modified": "2026-03-27T12:00:00Z",
+  "generator": "https://www.flickr.com",
+  "items": [
+    {
+      "title": "Red Tulip",
+      "link": "https://www.flickr.com/photos/example/1001/",
+      "media": { "m": "https://live.staticflickr.com/example/1001_m.jpg" },
+      "date_taken": "2026-03-20T10:00:00-08:00",
+      "description": "A red tulip in bloom",
+      "published": "2026-03-20T18:00:00Z",
+      "author": "nobody@flickr.com (Jane Doe)",
+      "author_id": "12345@N00",
+      "tags": "flowers red tulip"
+    },
+    {
+      "title": "Sunflower Field",
+      "link": "https://www.flickr.com/photos/example/1002/",
+      "media": { "m": "https://live.staticflickr.com/example/1002_m.jpg" },
+      "date_taken": "2026-03-21T11:00:00-08:00",
+      "description": "A field of sunflowers",
+      "published": "2026-03-21T19:00:00Z",
+      "author": "nobody@flickr.com (John Smith)",
+      "author_id": "67890@N00",
+      "tags": "flowers yellow sunflower"
+    },
+    {
+      "title": "Wild Orchid",
+      "link": "https://www.flickr.com/photos/example/1003/",
+      "media": { "m": "https://live.staticflickr.com/example/1003_m.jpg" },
+      "date_taken": "2026-03-22T09:30:00-08:00",
+      "description": "An orchid growing wild",
+      "published": "2026-03-22T17:30:00Z",
+      "author": "nobody@flickr.com (Ana Lee)",
+      "author_id": "24680@N00",
+      "tags": "flowers purple orchid"
+    }
+  ]
+}
